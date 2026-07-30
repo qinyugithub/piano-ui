@@ -1,0 +1,39 @@
+AGENTS.md
+  s_65c28d6529b645::t_af867ca46f824c 1
+  s_65c28d6529b645::t_40006e0fb29594 3,25
+  s_65c28d6529b645::t_15458a815dc4f2 21-22,39
+vite.config.ts
+  s_65c28d6529b645::t_729381ec66b56f 4-7
+  s_65c28d6529b645::t_af867ca46f824c 9-22
+  s_65c28d6529b645::t_40006e0fb29594 1-3,8
+src/index.css
+  s_65c28d6529b645::t_729381ec66b56f 1
+package.json
+  s_65c28d6529b645::t_af867ca46f824c 2
+src/assets/fonts/licenses/oxanium-OFL.txt
+  s_65c28d6529b645::t_3bbda71278d198 1-93
+src/assets/fonts/licenses/noto-sans-sc-OFL.txt
+  s_65c28d6529b645::t_3bbda71278d198 1-20,22-93
+  s_65c28d6529b645::t_3ebfe2fb3f0049 21
+src/assets/fonts/licenses/dancing-script-OFL.txt
+  s_65c28d6529b645::t_3ebfe2fb3f0049 21
+  s_65c28d6529b645::t_3bbda71278d198 1-20,22-93
+src/fonts.css
+  s_65c28d6529b645::t_3bbda71278d198 1-857
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.10",
+  "base_commit_sha": "5fb2f4533290b32073e4b80cda71602b68900616",
+  "prompts": {},
+  "sessions": {
+    "s_65c28d6529b645": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fb204-0b37-77a3-bcf2-afc7538aa0ae",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "qinyu <qinyu@wedobest.com.cn>"
+    }
+  }
+}
