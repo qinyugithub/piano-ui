@@ -1,6 +1,6 @@
-# figma-make-app
+# piano-ui
 
-这是一个运行在 Figma Make 中的 Vue 3 + Vite + Tailwind CSS 项目。
+这是一个使用 Vue 3、Vite 与 Tailwind CSS 构建的钢琴练习界面项目。
 
 ## 开发服务器
 
@@ -18,9 +18,11 @@ Vite 开发服务器已在 `$PORT`（默认 8443）上运行，无需手动启�
 - `src/AppIcon.vue`：可复用的界面图标组件
 - `src/HandIcon.vue`：可复用的手势图标组件
 - `src/index.css`：全局 CSS 入口与 Tailwind CSS v4 引入文件
+- `src/fonts.css`：本地字体声明，引用 `src/assets/fonts` 中的 WOFF2 文件
+- `src/assets/fonts`：项目自带字体及其开源许可证，不依赖运行时字体网络请求
 - `index.html`：包含 `#root` 并加载 `src/main.ts` 的 Vite HTML 外壳
 - `package.json`：项目依赖及 Vite 构建、开发、预览和格式化脚本
-- `vite.config.ts`：Vue、Tailwind CSS v4、Figma Make 插件与 `@` 到 `src` 别名的 Vite 配置
+- `vite.config.ts`：Vue、Tailwind CSS v4 与 `@` 到 `src` 别名的 Vite 配置
 - `.mise.toml`：Node.js 与 pnpm 工具链版本
 
 ## 依赖
@@ -34,7 +36,7 @@ Vite 开发服务器已在 `$PORT`（默认 8443）上运行，无需手动启�
 
 项目通过 `vite.config.ts` 中配置的 `@tailwindcss/vite` 插件使用 Tailwind CSS v4。`src/index.css` 通过 `@import 'tailwindcss';` 引入 Tailwind。请在 Vue 模板中直接使用 Tailwind 工具类，并将全局 CSS 或 Tailwind v4 主题定制放在 `src/index.css` 中。本项目无需 Tailwind 配置文件或 PostCSS 配置。
 
-`src/main.ts` 会引入 `src/index.css`，因此全局字体配置应放在 `src/index.css` 中。CSS 的 `@import` 语句应位于最前面，之后再添加 `@font-face` 规则与默认字体设置。
+`src/main.ts` 会引入 `src/index.css`，因此全局字体配置应放在 `src/index.css` 中。本地字体声明统一放在 `src/fonts.css`，字体文件放在 `src/assets/fonts`。CSS 的 `@import` 语句应位于最前面，之后再添加默认字体设置。
 
 ## 代码质量
 
