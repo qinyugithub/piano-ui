@@ -1,0 +1,12 @@
+{
+  "title": "健身 App 首页设计",
+  "description": "This fitness app for busy professionals offers a user-friendly interface to track workouts, progress, and daily training, enhancing motivation and engagement.",
+  "language": "zh-CN",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
